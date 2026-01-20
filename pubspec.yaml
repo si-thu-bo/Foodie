@@ -1,0 +1,53 @@
+name: foodie
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: 
+  image_pixels: 
+  card_swiper: 
+  flutter_styled_toast: 
+  socket_io_client: ^1.0.0
+  image_picker: ^1.2.0
+  flutter_riverpod: 
+  riverpod_annotation: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  riverpod_generator:
+  build_runner:
+  flutter_lints: ^5.0.0
+flutter:
+
+ 
+  uses-material-design: true
+
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  fonts:
+    - family: Title
+      fonts:
+        - asset: assets/fonts/Domine-Bold.ttf
+        - asset: assets/fonts/Domine-Regular.ttf
+    - family: English
+      fonts:
+        - asset: assets/fonts/OpenSans-Italic.ttf
+        - asset: assets/fonts/OpenSans-Regular.ttf
+        - asset: assets/fonts/OpenSans-Bold.ttf
+    - family: Burmese
+      fonts:
+        - asset: assets/fonts/Padauk-Bold.ttf
+        - asset: assets/fonts/Padauk-Regular.ttf
+
